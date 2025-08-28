@@ -1,0 +1,117 @@
+.node-modal {
+  max-width: 600px;
+  width: 90%;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.modal-title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.modal-icon {
+  color: var(--primary-color);
+}
+
+.modal-title h2 {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: 1.5rem;
+}
+
+.close-button {
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 0.375rem;
+  transition: all 0.2s ease;
+}
+
+.close-button:hover {
+  background-color: var(--secondary-color);
+  color: var(--text-primary);
+}
+
+.modal-content {
+  margin-bottom: 1.5rem;
+}
+
+.section {
+  margin-bottom: 1.5rem;
+}
+
+.section h3 {
+  margin: 0 0 0.75rem 0;
+  color: var(--text-primary);
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.interests-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.restaurants-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.restaurant-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  border-radius: 0.375rem;
+  background-color: var(--secondary-color);
+}
+
+.restaurant-item.liked {
+  border-left: 3px solid var(--accent-color);
+}
+
+.restaurant-item.disliked {
+  border-left: 3px solid #ef4444;
+}
+
+.restaurant-icon.liked {
+  color: var(--accent-color);
+}
+
+.restaurant-icon.disliked {
+  color: #ef4444;
+}
+
+.no-data {
+  color: var(--text-secondary);
+  font-style: italic;
+  margin: 0;
+}
+
+.notes {
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin: 0;
+  padding: 0.75rem;
+  background-color: var(--secondary-color);
+  border-radius: 0.375rem;
+}
+
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+} 

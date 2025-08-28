@@ -6,12 +6,14 @@
     "@testing-library/jest-dom": "^5.16.4",
     "@testing-library/react": "^13.3.0",
     "@testing-library/user-event": "^13.5.0",
+    "d3": "^7.8.5",
+    "d3-force": "^3.0.0",
+    "dotenv": "^17.2.1",
+    "lucide-react": "^0.263.1",
+    "neo4j-driver": "^5.28.1",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-scripts": "5.0.1",
-    "d3": "^7.8.5",
-    "d3-force": "^3.0.0",
-    "lucide-react": "^0.263.1",
     "web-vitals": "^2.1.4"
   },
   "scripts": {
@@ -37,5 +39,19 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
-  }
-} 
+  },
+  "description": "A sleek, modern React application that visualizes a social graph of friends and provides intelligent restaurant recommendations based on their preferences and interests.",
+  "main": "init-neo4j.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alonr619/network-recommender.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/alonr619/network-recommender/issues"
+  },
+  "homepage": "https://github.com/alonr619/network-recommender#readme"
+}
